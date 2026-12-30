@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#ec4899" stroke="#1e1b2e" stroke-width="3"/>
+  <!-- Open book -->
+  <path d="M16 24c0-2 1.8-3.5 4-3.5h8c2.2 0 4 1.8 4 4v21c0-1.8-1.8-3.2-4-3.2h-8c-2.2 0-4 1.2-4 2.7V24z" fill="#fff6e5" stroke="#1e1b2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M48 24c0-2-1.8-3.5-4-3.5h-8c-2.2 0-4 1.8-4 4v21c0-1.8 1.8-3.2 4-3.2h8c2.2 0 4 1.2 4 2.7V24z" fill="#e0f2fe" stroke="#1e1b2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Spark above the book -->
+  <path d="M32 9l2.4 6.2L40.5 17.5l-6.1 2.3L32 26l-2.4-6.2-6.1-2.3 6.1-2.3L32 9z" fill="#fbbf24" stroke="#1e1b2e" stroke-width="2" stroke-linejoin="round"/>
+</svg>
