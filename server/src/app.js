@@ -19,6 +19,8 @@ const allowedOrigins = new Set(
     .map((o) => o.trim().replace(/\/$/, ''))
     .filter(Boolean)
 );
+allowedOrigins.add('https://skillsaga-cyan.vercel.app');
+allowedOrigins.add('https://skillsaga-legacyx1.vercel.app');
 if (env.NODE_ENV === 'development') {
   allowedOrigins.add('http://localhost:5173');
 }
